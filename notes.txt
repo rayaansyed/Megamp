@@ -1,0 +1,40 @@
+MEGAMP – SOFTWARE TASK NOTES
+Battery Warranty Claims Dashboard
+
+IMPLEMENTATION NOTES
+- The dashboard is a single HTML file with embedded CSS and JavaScript.
+- It includes 15 fictional sample warranty claims, as requested.
+- Claim status values are restricted to New, Inspection, Approved and Rejected.
+- New claims can move to Inspection. Inspection claims can be Approved or Rejected.
+- Approved and Rejected are terminal states in this demo.
+- Search supports claim number and battery serial number. The status filter can be used independently or together with search.
+- Summary cards and navigation counts are recalculated after each update.
+- Browser localStorage is used to preserve demo changes on the same browser. This is not a backend or shared database.
+
+FUTURE IMPROVEMENTS
+1. Connect the dashboard to a secure backend API and production database.
+2. Add staff sign-in and role-based permissions.
+3. Record an audit trail for every claim status change, including user and timestamp.
+4. Add a claim registration form and customer contact details.
+5. Support inspection notes, photographs and supporting documents.
+6. Add reporting for claim volumes, approval rates and processing time.
+7. Add notifications for claims waiting for inspection or a decision.
+8. Add automated tests and deployment monitoring.
+
+AI TOOLS USED
+Disclose the AI tools actually used during development. If AI assistance was used, describe it accurately (for example: brainstorming, code review or debugging support). Review, understand and test all submitted code yourself.
+
+DATA DISCLAIMER
+All claim records in this assignment are fictional demonstration data. No real customer or battery information is included.
+
+Additional dashboard capabilities implemented
+- Register new warranty claims from the dashboard.
+- Search by claim number, serial number, battery model or city.
+- Filter by claim status and city; sort by date, claim number or status.
+- Open a claim details view and save inspection/internal remarks.
+- View status history for claims updated during the demo.
+- View a claim distribution chart and current work-queue summary.
+- View pending work and recently updated claims in the Updates panel.
+- Export the expanded claim register to CSV.
+
+Note: This remains a frontend-only demonstration. Data is stored in the current browser using localStorage; it is not shared between users or devices.
